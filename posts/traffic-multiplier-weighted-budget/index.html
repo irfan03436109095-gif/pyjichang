@@ -1,15 +1,17 @@
 <!doctype html>
 <html lang="zh-CN" data-theme="qinghang-budget">
 
+
+
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>机场流量倍率怎样算进预算？做一张加权流量表 · 便宜机场推荐</title>
-<meta name="description" content="机场流量倍率怎么计算？建立加权流量表，核对GB与GiB口径、节点倍率和套餐余额，避免只看标称流量。">
+<meta name="description" content="机场节点标注不同流量倍率时，怎样算同一任务的真实预算？先抄清服务方对GB、GiB、上传下载和倍率的计量说明，再按各节点的任务用量建立加权流量表，利用小样本对比前后套餐余额。把实际扣量带入月付与流量包的成本模型，避免只按套餐标称容量下单。">
 <meta name="keywords" content="机场流量倍率,加权流量,套餐预算,便宜机场推荐">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/">
 <meta property="og:title" content="机场流量倍率怎样算进预算？做一张加权流量表">
-<meta property="og:description" content="机场流量倍率怎么计算？建立加权流量表，核对GB与GiB口径、节点倍率和套餐余额，避免只看标称流量。">
+<meta property="og:description" content="机场节点标注不同流量倍率时，怎样算同一任务的真实预算？先抄清服务方对GB、GiB、上传下载和倍率的计量说明，再按各节点的任务用量建立加权流量表，利用小样本对比前后套餐余额。把实际扣量带入月付与流量包的成本模型，避免只按套餐标称容量下单。">
 <meta property="og:url" content="https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="便宜机场推荐">
@@ -17,10 +19,10 @@
 <meta property="og:image" content="https://www.pyjichang.cc/assets/media/87b5713c-0100-41d2-9145-c21bb15b61ad.webp"><meta property="og:image:alt" content="便宜机场推荐">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="机场流量倍率怎样算进预算？做一张加权流量表">
-<meta name="twitter:description" content="机场流量倍率怎么计算？建立加权流量表，核对GB与GiB口径、节点倍率和套餐余额，避免只看标称流量。">
+<meta name="twitter:description" content="机场节点标注不同流量倍率时，怎样算同一任务的真实预算？先抄清服务方对GB、GiB、上传下载和倍率的计量说明，再按各节点的任务用量建立加权流量表，利用小样本对比前后套餐余额。把实际扣量带入月付与流量包的成本模型，避免只按套餐标称容量下单。">
 <meta name="twitter:image" content="https://www.pyjichang.cc/assets/media/87b5713c-0100-41d2-9145-c21bb15b61ad.webp">
-<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-28T09:07:17&#43;08:00"><meta property="article:modified_time" content="2026-09-28T09:07:39&#43;08:00"><meta property="article:tag" content="预算规划"><meta property="article:tag" content="套餐核验">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-09-28T09:07:39+08:00","datePublished":"2026-09-28T09:07:17+08:00","description":"机场流量倍率怎么计算？建立加权流量表，核对GB与GiB口径、节点倍率和套餐余额，避免只看标称流量。","headline":"机场流量倍率怎样算进预算？做一张加权流量表","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/","@type":"WebPage"},"url":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.pyjichang.cc/","name":"便宜机场推荐","position":1},{"@type":"ListItem","item":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/","name":"机场流量倍率怎样算进预算？做一张加权流量表","position":2}]}]}</script>
+<meta name="author" content="王牌飞行员"><meta property="article:published_time" content="2026-09-28T09:07:17&#43;08:00"><meta property="article:modified_time" content="2026-12-05T20:00:33&#43;08:00"><meta property="article:tag" content="预算规划"><meta property="article:tag" content="套餐核验">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/#article","@type":"BlogPosting","author":{"@type":"Person","name":"王牌飞行员"},"dateModified":"2026-12-05T20:00:33+08:00","datePublished":"2026-09-28T09:07:17+08:00","description":"机场节点标注不同流量倍率时，怎样算同一任务的真实预算？先抄清服务方对GB、GiB、上传下载和倍率的计量说明，再按各节点的任务用量建立加权流量表，利用小样本对比前后套餐余额。把实际扣量带入月付与流量包的成本模型，避免只按套餐标称容量下单。","headline":"机场流量倍率怎样算进预算？做一张加权流量表","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/","@type":"WebPage"},"url":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.pyjichang.cc/","name":"便宜机场推荐","position":1},{"@type":"ListItem","item":"https://www.pyjichang.cc/posts/traffic-multiplier-weighted-budget/","name":"机场流量倍率怎样算进预算？做一张加权流量表","position":2}]}]}</script>
 
 <script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.pyjichang.cc/assets/theme/style.css">

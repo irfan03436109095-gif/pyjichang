@@ -1,15 +1,17 @@
 <!doctype html>
 <html lang="zh-CN" data-theme="qinghang-budget">
 
+
+
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>网络原理 · 便宜机场推荐</title>
-<meta name="description" content="解释延迟、带宽、DNS和代理接管范围，区分网络测试与实际网页任务，读懂线路和流量计量。">
+<meta name="description" content="网络原理专题解释DNS、延迟、带宽、代理接管和实际出口的区别，结合同地区节点、浏览器安全DNS、ICMP及网页请求等问题定位连接瓶颈。也提供流量倍率、下载速度单位与设备账单的核对方法，用可复查的任务和记录理解套餐限制，而非只凭名义参数判断。">
 <meta name="keywords" content="代理原理,DNS,带宽,系统代理,TUN">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://www.pyjichang.cc/categories/network-basics/">
 <meta property="og:title" content="网络原理">
-<meta property="og:description" content="解释延迟、带宽、DNS和代理接管范围，区分网络测试与实际网页任务，读懂线路和流量计量。">
+<meta property="og:description" content="网络原理专题解释DNS、延迟、带宽、代理接管和实际出口的区别，结合同地区节点、浏览器安全DNS、ICMP及网页请求等问题定位连接瓶颈。也提供流量倍率、下载速度单位与设备账单的核对方法，用可复查的任务和记录理解套餐限制，而非只凭名义参数判断。">
 <meta property="og:url" content="https://www.pyjichang.cc/categories/network-basics/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="便宜机场推荐">
@@ -17,10 +19,10 @@
 <meta property="og:image" content="https://www.pyjichang.cc/assets/media/87b5713c-0100-41d2-9145-c21bb15b61ad.webp"><meta property="og:image:alt" content="便宜机场推荐">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="网络原理">
-<meta name="twitter:description" content="解释延迟、带宽、DNS和代理接管范围，区分网络测试与实际网页任务，读懂线路和流量计量。">
+<meta name="twitter:description" content="网络原理专题解释DNS、延迟、带宽、代理接管和实际出口的区别，结合同地区节点、浏览器安全DNS、ICMP及网页请求等问题定位连接瓶颈。也提供流量倍率、下载速度单位与设备账单的核对方法，用可复查的任务和记录理解套餐限制，而非只凭名义参数判断。">
 <meta name="twitter:image" content="https://www.pyjichang.cc/assets/media/87b5713c-0100-41d2-9145-c21bb15b61ad.webp">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.pyjichang.cc/categories/network-basics/#collection","@type":"CollectionPage","description":"解释延迟、带宽、DNS和代理接管范围，区分网络测试与实际网页任务，读懂线路和流量计量。","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"Steam更新的“下载”和“磁盘”为什么差很多？机场流量预算按这三本账算","position":1,"url":"https://www.pyjichang.cc/posts/steam-update-download-disk-proxy-traffic-ledgers/"},{"@type":"ListItem","name":"“不限量机场”真的没有限制吗？限速、公平使用与套餐边界核对","position":2,"url":"https://www.pyjichang.cc/posts/unlimited-proxy-plan-fair-use-limits/"},{"@type":"ListItem","name":"机场流量扣得比下载文件大？上传、倍率和后台任务这样对账","position":3,"url":"https://www.pyjichang.cc/posts/proxy-data-usage-more-than-file-size/"},{"@type":"ListItem","name":"同地区节点为何体验不同？看目标网站与实际网络路径","position":4,"url":"https://www.pyjichang.cc/posts/same-region-different-path/"},{"@type":"ListItem","name":"浏览器安全DNS会影响代理吗？分清三处解析设置再排查","position":5,"url":"https://www.pyjichang.cc/posts/browser-doh-proxy-layers/"},{"@type":"ListItem","name":"Mbps与MB/s怎么换算？下载耗时和套餐速率的计算方法","position":6,"url":"https://www.pyjichang.cc/posts/mbps-mbs-download-time/"},{"@type":"ListItem","name":"ping通了为什么网页仍打不开？ICMP与应用请求分开验证","position":7,"url":"https://www.pyjichang.cc/posts/ping-success-web-failure/"}]},"name":"网络原理","url":"https://www.pyjichang.cc/categories/network-basics/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.pyjichang.cc/","name":"便宜机场推荐","position":1},{"@type":"ListItem","item":"https://www.pyjichang.cc/categories/network-basics/","name":"网络原理","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://www.pyjichang.cc/categories/network-basics/#collection","@type":"CollectionPage","description":"网络原理专题解释DNS、延迟、带宽、代理接管和实际出口的区别，结合同地区节点、浏览器安全DNS、ICMP及网页请求等问题定位连接瓶颈。也提供流量倍率、下载速度单位与设备账单的核对方法，用可复查的任务和记录理解套餐限制，而非只凭名义参数判断。","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"Steam更新的“下载”和“磁盘”为什么差很多？机场流量预算按这三本账算","position":1,"url":"https://www.pyjichang.cc/posts/steam-update-download-disk-proxy-traffic-ledgers/"},{"@type":"ListItem","name":"“不限量机场”真的没有限制吗？限速、公平使用与套餐边界核对","position":2,"url":"https://www.pyjichang.cc/posts/unlimited-proxy-plan-fair-use-limits/"},{"@type":"ListItem","name":"机场流量扣得比下载文件大？上传、倍率和后台任务这样对账","position":3,"url":"https://www.pyjichang.cc/posts/proxy-data-usage-more-than-file-size/"},{"@type":"ListItem","name":"同地区节点为何体验不同？看目标网站与实际网络路径","position":4,"url":"https://www.pyjichang.cc/posts/same-region-different-path/"},{"@type":"ListItem","name":"浏览器安全DNS会影响代理吗？分清三处解析设置再排查","position":5,"url":"https://www.pyjichang.cc/posts/browser-doh-proxy-layers/"},{"@type":"ListItem","name":"Mbps与MB/s怎么换算？下载耗时和套餐速率的计算方法","position":6,"url":"https://www.pyjichang.cc/posts/mbps-mbs-download-time/"},{"@type":"ListItem","name":"ping通了为什么网页仍打不开？ICMP与应用请求分开验证","position":7,"url":"https://www.pyjichang.cc/posts/ping-success-web-failure/"}]},"name":"网络原理","url":"https://www.pyjichang.cc/categories/network-basics/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://www.pyjichang.cc/","name":"便宜机场推荐","position":1},{"@type":"ListItem","item":"https://www.pyjichang.cc/categories/network-basics/","name":"网络原理","position":2}]}]}</script>
 
 <script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
 <link rel="stylesheet" href="https://www.pyjichang.cc/assets/theme/style.css">
@@ -72,7 +74,7 @@
 
 
 <div class="content-column">
-<header class="archive-header"><h1>网络原理</h1><p>解释延迟、带宽、DNS和代理接管范围，区分网络测试与实际网页任务，读懂线路和流量计量。</p></header>
+<header class="archive-header"><h1>网络原理</h1><p>网络原理专题解释DNS、延迟、带宽、代理接管和实际出口的区别，结合同地区节点、浏览器安全DNS、ICMP及网页请求等问题定位连接瓶颈。也提供流量倍率、下载速度单位与设备账单的核对方法，用可复查的任务和记录理解套餐限制，而非只凭名义参数判断。</p></header>
 
 
 <header class="section-heading"><div><p class="tiny-label">把选择看清楚</p><h2>本栏文章</h2></div></header>
